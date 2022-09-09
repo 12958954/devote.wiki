@@ -8,11 +8,11 @@
 
 Team: [Baljinder Benipal](https://git.uwaterloo.ca/bs2benip), [Linnea Palmblad](https://git.uwaterloo.ca/lpalmbla), [Anushka Tayal](https://git.uwaterloo.ca/atayal), [Haifan Wang](https://git.uwaterloo.ca/h769wang) (Team 204)
 
-We meet MWF through the week. Meeting minutes are tracked [here](https://git.uwaterloo.ca/bs2benip/cs398-project/-/wikis/Meeting-minutes).
+We meet MWF through the week. Meeting minutes are tracked [here](https://github.com/12958954/devote/wiki/Meeting-minutes).
 
 ## Project Details
 
-1. [Introduction](/bs2benip/cs398-project/-/wikis/Final-Report/Introduction)
+1. [Introduction](/12958954/devote/wiki/Introduction)
 1. [Requirements](/bs2benip/cs398-project/-/wikis/Final-Report/Requirements)
 1. [Analysis & Design](/bs2benip/cs398-project/-/wikis/Final-Report/Analysis-Design)
 1. [Implementation](/bs2benip/cs398-project/-/wikis/Final-Report/Implementation)
