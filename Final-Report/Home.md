@@ -6,7 +6,7 @@
 
 ![Screenshot_2022-03-30_at_15.15.32](uploads/bbbeec12382f9814caf69565e553ba35/Screenshot_2022-03-30_at_15.15.32.png)
 
-Team: [Baljinder Benipal](https://git.uwaterloo.ca/bs2benip), [Linnea Palmblad](https://git.uwaterloo.ca/lpalmbla), [Anushka Tayal](https://git.uwaterloo.ca/atayal), [Haifan Wang](https://git.uwaterloo.ca/h769wang) (Team 204)
+Team: [Haifan Wang](/12958954), [Baljinder Benipal](https://git.uwaterloo.ca/bs2benip), [Linnea Palmblad](https://git.uwaterloo.ca/lpalmbla), [Anushka Tayal](https://git.uwaterloo.ca/atayal) (Team 204)
 
 We meet MWF through the week. Meeting minutes are tracked [here](https://github.com/12958954/devote/wiki/Meeting-minutes).
 
@@ -48,7 +48,7 @@ Here are some basic instructions for using Devote.
 
 To install **Devote**, use one of the installers below. You may need to provide a password to authenticate the installation.
 
-[Version 1.3](/bs2benip/cs398-project/-/wikis/Final-Report/Sprint-3-Release) represents the final product release.
+[Version 1.3](/12958954/devote/wiki/Sprint-3-Release) represents the final product release.
 
 ## Releases
 
