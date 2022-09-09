@@ -13,10 +13,10 @@ We meet MWF through the week. Meeting minutes are tracked [here](https://github.
 ## Project Details
 
 1. [Introduction](/12958954/devote/wiki/Introduction)
-1. [Requirements](/bs2benip/cs398-project/-/wikis/Final-Report/Requirements)
-1. [Analysis & Design](/bs2benip/cs398-project/-/wikis/Final-Report/Analysis-Design)
-1. [Implementation](/bs2benip/cs398-project/-/wikis/Final-Report/Implementation)
-1. [Testing](/bs2benip/cs398-project/-/wikis/Final-Report/Testing)
+1. [Requirements](/12958954/devote/wiki/Requirements)
+1. [Analysis & Design](/12958954/devote/wiki/Analysis-Design)
+1. [Implementation](/12958954/devote/wiki/Implementation)
+1. [Testing](/12958954/devote/wiki/Testing)
 
 ## Usage Instructions
 
@@ -52,6 +52,6 @@ To install **Devote**, use one of the installers below. You may need to provide 
 
 ## Releases
 
-* [Version 1.1](/bs2benip/cs398-project/-/wikis/Final-Report/Sprint-1-Release) - Sprint 1 release
-* [Version 1.2](/bs2benip/cs398-project/-/wikis/Final-Report/Sprint-2-Release) - Sprint 2 release
-* [Version 1.3](/bs2benip/cs398-project/-/wikis/Final-Report/Sprint-3-Release) - Sprint 3 release
+* [Version 1.1](/12958954/devote/wiki/Sprint-1-Release) - Sprint 1 release
+* [Version 1.2](/12958954/devote/wiki/Sprint-2-Release) - Sprint 2 release
+* [Version 1.3](/12958954/devote/wiki/Sprint-3-Release) - Sprint 3 release
