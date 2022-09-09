@@ -11,4 +11,4 @@ This sprint included the following functionality:
 
 Installers
 
-* macOS package \[[.tar\](https://git.uwaterloo.ca/bs2benip/cs398-project/-/blob/master/cs398-project.tar)]\[[.zip\]](https://git.uwaterloo.ca/bs2benip/cs398-project/-/blob/master/cs398-project.zip)
+* macOS package \[[.tar\](/12958954/devote/blob/main/cs398-project.tar)]\[[.zip\]](/12958954/devote/blob/main/cs398-project.zip)
