@@ -11,4 +11,4 @@ This sprint included the following functionality:
 
 Installers
 
-* macOS package \[[.tar\]](/12958954/devote/blob/main/cs398-project.tar)]\[[.zip\]](/12958954/devote/blob/main/cs398-project.zip)
+* macOS package \[[.tar\]](/12958954/devote/blob/main/cs398-project.tar)\[[.zip\]](/12958954/devote/blob/main/cs398-project.zip)
